@@ -333,23 +333,29 @@ Both of the above examples compile into:
 }
 ```
 
-However, `:extend` attached to an interpolated selector works:
+However, `:extend` can be attached to an interpolated selector using the nested `&:extend` form:
 
 ```less
 .bucket {
   color: blue;
 }
-@{variable}:extend(.bucket) {}
+@{variable} {
+  &:extend(.bucket);
+}
 @variable: .selector;
 ```
 
 compiles to:
 
-```less
-.bucket, .selector {
+```css
+.bucket,
+.selector {
   color: blue;
 }
 ```
+
+> Note: `@{variable}:extend(.bucket) {}` does not currently extend the interpolated selector. Use the nested `&:extend` form shown above.
+
 
 ### Scoping / Extend Inside @media
 
