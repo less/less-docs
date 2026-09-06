@@ -62,6 +62,16 @@
         {{/is}}        
         {{/is}}
 
+        {{#is slug 'resources'}}
+<li class="active">
+  <span>Resources</span>
+</li>
+{{else}}
+<li>
+  <a href="{{rel 'resources'}}/">Resources</a>
+</li>
+{{/is}}
+
         {{#is slug 'tools'}}
         <li class="active">
           <span>Tools</span>
