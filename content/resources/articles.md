@@ -3,7 +3,7 @@ title: Articles
 ---
 
 
-| | | |
+| Resource | Author | Description |
 |---|---|---|
 | [Getting Started with LESS](https://mlambert.medium.com/getting-started-with-less-f1a6fc4f42ce) | Matt Lambert | Beginner-friendly introduction to the Less CSS preprocessor. |
 | [Less.js Misc Functions](https://www.geeksforgeeks.org/javascript/less-js-misc-functions/) | GeeksforGeeks | Miscellaneous functions available in Less.js. |
